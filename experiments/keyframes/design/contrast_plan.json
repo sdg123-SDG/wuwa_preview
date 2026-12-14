@@ -1,0 +1,24 @@
+{
+  "title": "Training-episode-only contrastive image pretraining",
+  "method": "SimCLR-inspired small convolutional encoder, RGB only. One id per frame, adjacent view only if the perceptual hash is close. No external weights. No labels or frames of either held video in the pretraining batches. Fixed epochs, then freeze.",
+  "seed": 20261212,
+  "epochs": 15,
+  "batches": 85,
+  "batch": 128,
+  "temp": 0.18,
+  "near_time": 1,
+  "near_hash": 14,
+  "architectures": [
+    "random",
+    "still",
+    "temporal"
+  ],
+  "compare": [
+    "feature_only",
+    "all_plus",
+    "frozen_linear",
+    "context"
+  ],
+  "primary": "temporal vs random embeddings on the same compact binary tree. Hold base F=393, same seeds 20261212,44021,81769,30871,76097. Evaluate reference nDCG@3 and single automatic schedule, 420 and 419. Compare equal-weight merge with fixed reference-pair A. All checks exploratory, independent of released files.",
+  "source": "https://proceedings.mlr.press/v119/chen20j.html"
+}

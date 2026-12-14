@@ -1,0 +1,83 @@
+[
+  {
+    "version": "3.0",
+    "seconds": 4469,
+    "blocks": 33319,
+    "chapters": 68,
+    "pictures": 136,
+    "entries": 7,
+    "facts": 84
+  },
+  {
+    "version": "3.1",
+    "seconds": 3958,
+    "blocks": 24466,
+    "chapters": 57,
+    "pictures": 114,
+    "entries": 8,
+    "facts": 67
+  },
+  {
+    "version": "3.2",
+    "seconds": 2777,
+    "blocks": 26152,
+    "chapters": 45,
+    "pictures": 90,
+    "entries": 7,
+    "facts": 58
+  },
+  {
+    "version": "3.3",
+    "seconds": 3988,
+    "blocks": 37092,
+    "chapters": 69,
+    "pictures": 138,
+    "entries": 8,
+    "facts": 98
+  },
+  {
+    "version": "3.4",
+    "seconds": 3485,
+    "blocks": 31663,
+    "chapters": 49,
+    "pictures": 98,
+    "entries": 9,
+    "facts": 58
+  },
+  {
+    "version": "3.5",
+    "seconds": 5108,
+    "blocks": 39936,
+    "chapters": 69,
+    "pictures": 138,
+    "entries": 8,
+    "facts": 84
+  },
+  {
+    "version": "3.6",
+    "seconds": 3360,
+    "blocks": 22298,
+    "chapters": 48,
+    "pictures": 96,
+    "entries": 8,
+    "facts": 55
+  },
+  {
+    "version": "3.7",
+    "seconds": 4415,
+    "blocks": 32261,
+    "chapters": 61,
+    "pictures": 122,
+    "entries": 8,
+    "facts": 65
+  },
+  {
+    "version": "3.8",
+    "seconds": 2755,
+    "blocks": 20430,
+    "chapters": 41,
+    "pictures": 82,
+    "entries": 8,
+    "facts": 47
+  }
+]

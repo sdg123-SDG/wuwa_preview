@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>__TITLE__ · 鸣潮前瞻</title>
+<style>
+:root{color-scheme:light;--bg:#f5f6f1;--text:#152e30;--b:#d9e0d6;--faded:#5b6d6d;--accent:#006c5f;--a2:#dcf3e8;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:15px/1.65 -apple-system,"Microsoft YaHei",Arial,sans-serif}
+main,header>div,footer{max-width:1260px;margin:auto;padding:24px 4%}header{background:#112c30;color:#fff}
+h1{font-size:clamp(24px,4vw,38px);margin:.15em 0 .28em;letter-spacing:.02em;line-height:1.4}h2{margin:0;font-size:20px}header p{max-width:68em;color:#cbdedb;margin-bottom:2px}
+mark{background:#91ddbb;color:#122d2c;letter-spacing:.16em;font-weight:700;font-size:12px;border-radius:2px;padding:.25em .55em}
+select,input,button,textarea{font:inherit;color:inherit;border:1px solid var(--b);background:var(--paper);border-radius:7px;padding:8px 12px}input[type=search]{flex:1;min-width:145px}
+button{cursor:pointer;transition:background .1s linear}button.current,button:hover:not(:disabled){background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #efad40;outline-offset:3px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.end{margin-left:auto}.space{justify-content:space-between}.bar{background:var(--bg);padding-bottom:13px}.bar p{margin:0;color:var(--faded)}
+article{margin-bottom:20px;background:var(--paper);border:1px solid var(--b);padding:20px;border-radius:12px}small,.muted,footer{color:var(--faded);font-size:13px}
+.tag{font-size:13px;padding:3px 10px;border-radius:4px;background:var(--a2);color:var(--accent);font-weight:600}.tag.warn{color:#9b510f;background:#fff1df}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px}
+figure{margin:0;min-width:0}figure.only{grid-column:span 2;max-width:590px}figure button.img{display:block;width:100%;padding:0;background:#1b343a;border:none;overflow:hidden}
+figure img{border-radius:7px;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;transition:transform .2s ease}figure button.img:hover img{transform:scale(1.025)}
+figcaption{margin-top:7px;font-size:14px;overflow-wrap:anywhere}figcaption>div{margin-bottom:4px}.stamp{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700;letter-spacing:.04em}.evidence{font-size:13px}
+nav{justify-content:center;gap:12px;padding:12px 0}dialog{width:min(1120px,96vw);border:none;border-radius:12px;padding:14px;color:var(--text);background:var(--paper)}
+dialog::backdrop{background:rgba(0,14,15,.8)}dialog img{width:100%;display:block;max-height:74vh;object-fit:contain;background:#122d2d}dialog p{white-space:pre-wrap;line-break:anywhere;max-height:19vh;overflow:auto}textarea{width:100%;min-height:240px;font:13px/1.55 monospace}a{color:var(--accent)}.choices{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.choices button{font-size:14px;padding:5px 11px}.empty{padding:40px;text-align:center}
+@media(max-width:810px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{gap:8px}article{padding:14px}}
+@media(max-width:570px){.cards{grid-template-columns:1fr}figure.only{grid-column:auto}.end{margin-left:0}h2{font-size:18px}input[type=search]{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><header><div><mark>鸣潮前瞻　3.0 — 3.8</mark><h1>__TITLE__</h1><p>__INTRO__</p></div></header>
+<main><div class="row bar" id="filters"></div><div id="status" class="bar muted" aria-live="polite"></div><div id="content"></div><nav id="pager" class="row"></nav></main>
+<dialog id="zoom"><div class="row space" style="padding-bottom:10px"><b id="label"></b><button onclick="el('zoom').close()">关闭</button></div><img id="original" alt="原图"><p id="meta"></p></dialog>
+<dialog id="results"><div class="row space"><h2>评分内容</h2><button onclick="el('results').close()">关闭</button></div><p>全选并复制下方 CSV。需要保留时，请在项目服务器另存为 UTF-8 文件。页面关闭后清空当前作答。</p><textarea readonly id="answer"></textarea></dialog>
+<footer>实验三 · 九期逐期留出　/　图片来自项目内的原视频。点击画面可查看原图，按 Esc 返回。</footer>
+<script type="application/json" id="dataset">__JSON__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), database=JSON.parse(el('dataset').textContent), blind=__BLIND__;
+const e=(tag,txt,cls)=>{const x=document.createElement(tag);if(txt!=null)x.textContent=txt;if(cls)x.className=cls;return x};
+const btn=(txt,evt,c)=>{let a=e('button',txt,c);a.type='button';a.onclick=evt;return a};
+const sel=(label,options,onchange)=>{let d=e('select');d.setAttribute('aria-label',label);let h=e('option',label);h.value='';d.append(h);
+options.forEach(z=>{let o=e('option',z);o.value=z;d.append(o)});d.onchange=onchange;return d};
+const uniq=key=>[...new Set(database.map(z=>z[key]))].sort();
+const f=el('filters'),refresh=()=>{page=0;render()};
+const ver=sel('全部期号',uniq('v'),refresh),cat=sel('全部主题',uniq('topic'),refresh);
+const q=e('input');q.type='search';q.setAttribute('aria-label','筛选');q.placeholder='查找主题、时间或画面文字';q.oninput=refresh;
+const mode=sel('全部章节',['建议复核是否配图','展示一张','展示两张','展示三张'],refresh);
+let page=0,full=false,n=blind?1:6;const votes=new Map();
+const more=btn('显示全部备选',()=>{full=!full;more.textContent=full?'仅看速览':'显示全部备选';more.classList.toggle('current',full);render()});
+const opts=['合适','不合适','不确定'];
+const reply=btn('查看评分 CSV',()=>{el('answer').value=['id,judgment,note',...database.flatMap(r=>r.images.map(a=>a.id+','+(votes.get(a.id)||'')+','))].join('\n');el('results').showModal();el('answer').select()});
+const total=database.reduce((s,d)=>s+d.images.length,0);
+if(blind){f.append(ver,cat,reply);window.addEventListener('beforeunload',event=>{if(votes.size){event.preventDefault();event.returnValue=true}})}
+else f.append(ver,cat,mode,q,more);
+function visible(r){
+ if(ver.value && r.v!==ver.value ||cat.value&&r.topic!==cat.value)return false;
+ if(blind)return true;
+ if(mode.value==='建议复核是否配图'&&!r.review_no_picture)return false;
+ if(mode.value.startsWith('展示')&&mode.value!==['','展示一张','展示两张','展示三张'][r.count])return false;
+ let key=q.value.trim().toLowerCase();
+ return !key||[r.topic,r.time,...r.images.flatMap(a=>[a.clock,...a.screen_information.map(b=>b.text)])].join(' ').toLowerCase().includes(key);
+}
+function showFrame(r,a){
+ el('original').src=blind?a.relative:'../../../'+a.file;
+ el('label').textContent=r.v+'　'+r.topic+'　'+(a.when||a.clock);
+ el('meta').textContent=blind?'独立判断这幅画面是否适合本章。':(a.screen_information.length?'机器识别　'+a.screen_information.map(s=>s.category+' · '+s.text).join('　/　'):'这幅画面没有可列出的信息类文字。');
+ el('zoom').showModal();
+}
+function card(r,a,only){
+ const g=e('figure',null,only?'only':'');let b=btn('',()=>showFrame(r,a),'img');
+ const img=e('img');img.src=blind?a.relative:'../../../'+a.file;img.loading='lazy';img.alt=r.topic+' '+(a.when||a.clock);b.append(img);g.append(b);
+ const cap=e('figcaption'),top=e('div',null,'row');top.append(e('span',a.when||a.clock,'stamp'));
+ if(blind){top.append(e('small',a.id));cap.append(top);let set=e('div',null,'choices');
+ for(let x of opts){let t=btn(x,()=>{if(votes.get(a.id)===x)votes.delete(a.id);else votes.set(a.id,x);render()},votes.get(a.id)===x?'current':'');t.setAttribute('aria-pressed',votes.get(a.id)===x);set.append(t)}cap.append(set)}
+ else{top.append(e('small',(a.selected?'速览':'备选')+' · 第 '+a.rank+' 张'));if(a.similar_to_earlier)top.append(e('small','与前图相似'));cap.append(top);
+ if(a.preview_word)cap.append(e('span',a.preview_type+' · '+a.preview_word,'evidence'))}
+ g.append(cap);return g;
+}
+function episode(r){
+ const art=e('article'),row=e('div',null,'row'),cards=e('div',null,'cards');
+ row.append(e('span',r.v+' · '+(r.chapter||String(r.index).padStart(2,'0')),'tag'),e('h2',r.topic),e('small',r.time));
+ if(!blind&&r.review_no_picture)row.append(e('span','建议复核是否配图','tag warn'));
+ if(!blind)row.append(e('small',r.count+' 张速览 / '+r.candidates+' 个候选','end'));
+ const active=r.images.filter(z=>blind||full||z.selected);for(const a of active)cards.append(card(r,a,active.length===1));
+ art.append(row,cards);return art;
+}
+function go(i){page=i;render();window.scrollTo(0,0)}
+function render(){
+ let c=el('content'),p=el('pager');c.replaceChildren();p.replaceChildren();
+ let rows=database.filter(visible),pages=Math.max(1,Math.ceil(rows.length/n));page=Math.min(page,pages-1);
+ let slice=rows.slice(n*page,n*(page+1));if(!slice.length)c.append(e('p','没有符合条件的章节，请调整筛选项。','empty'));
+ for(let r of slice)c.append(episode(r));
+ el('status').textContent=rows.length+' 章　'+(blind?'已评 '+votes.size+' / '+total+' 张':'共 '+rows.reduce((s,r)=>s+(full?r.images.length:r.count),0)+' 张图　·　主题和画面文字由模型预测，关键信息请核对原图。');
+ let a=btn('上一页',()=>go(page-1)),b=btn('下一页',()=>go(page+1));a.disabled=page===0;b.disabled=page>=pages-1;
+ p.append(a,e('span',(page+1)+' / '+pages),b);
+}
+window.addEventListener('keydown',r=>{if(el('zoom').open||el('results').open||['INPUT','TEXTAREA','SELECT'].includes(r.target.tagName))return;
+ const b=el('pager').children;if(r.key==='ArrowRight'&&!b[2].disabled)go(page+1);if(r.key==='ArrowLeft'&&page>0)go(page-1)});
+render();
+</script></body></html>

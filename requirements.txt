@@ -1,0 +1,15 @@
+av==16.1.0
+ImageHash==4.3.2
+imageio-ffmpeg==0.8.1
+joblib==1.6.0
+lightgbm==4.7.0
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python-headless==5.0.0.93
+pillow==13.0.0
+RapidFuzz==3.14.6
+rapidocr==3.10.0
+scikit-learn==1.9.1
+scipy==1.18.1
+threadpoolctl==3.8.0
+torch==2.15.0

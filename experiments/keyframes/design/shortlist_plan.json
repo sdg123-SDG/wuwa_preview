@@ -1,0 +1,14 @@
+{
+  "scope": "A final exploratory analysis motivated by missed chapters in release 3.8. Use all episodes. Treat all data as previously observed. Both retrospective and chronological pipelines have already produced their own nested utility predictions excluding the target. The models stay fixed.",
+  "arms": [
+    "raw",
+    "probability",
+    "order",
+    "one_swap",
+    "swap_order"
+  ],
+  "inputs": "The five-group full 3 and actual displayed enhanced prefix at 2 per chapter. Triple includes 1 chapter with 2 pictures in chronological sample; use actual sizes. Evaluate full and brief independently. Keep six forecasts (five seed replays and their probability mean) in all protocols; use all-five mean as the main prediction.",
+  "scoring": "Reorder by expected conditional probability alone or by the pre-existing 0.65 z(base)+0.35 z(logit(probability clipped [0.01,0.99])). Reordering does not change the selected picture set, chapter or budget. Sort ties in original order.",
+  "improvement": "Test a single substitution keeping the first image and allowing one other choice to be replaced with a member of the original pre-diversity top six. Enumerate alternatives on ready-made machine scores only. Preserve every distinct machine text-class pair of length >1 and confidence ≥0.35, the number of perceptually close pairs (<7 and <12) cannot increase, nor can suppressed neighbors (≤3sec, hamming<10). The replacement maximizes additional predicted probability and must not lower the original raw score by more than 0.5 SD, the maximum per-candidate MMR cost. Also evaluate the 65/35 order after substitution. Report near and typed coverage separately.",
+  "decisions": "Treat historical 9-fold and rolling 5-fold evaluations as overlapping tests. Require higher same-chapter nDCG@3 in both, in addition to no loss in P@1, exact, near, typed coverage and duplicates relative to their baseline before recommending an order variant for future data. Do not replace any previous exports."
+}

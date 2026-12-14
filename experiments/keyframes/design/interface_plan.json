@@ -1,0 +1,12 @@
+{
+  "reason": "Historical starts have 90% grid placement. A retrospective simple nearest-5 check raised matched positive chapters 346 to 353 before these evaluations. This is exploratory and separate from the natural E2 handoff.",
+  "grids": [
+    1,
+    5,
+    10
+  ],
+  "default": 1,
+  "spec": "No retraining. Round each internal E2 boundary independently to nearest multiple of 5 or 10 seconds. Keep all 507 chapters and their original predicted topics in order. Rerun the same automatic five-view sampler, 45-tree ensemble, gates and identical average two-image quota on each alternative. Require full baseline identity. Report E2 topic F1, F1@5 and @10, same-topic hits and E3 independently. Do not replace E2.",
+  "control": "No snapping in original. Secondary variant uses only same-category boundaries and the 5-second grid because E2 same-topic recall is an independent objective. Same count and no per-episode choices.",
+  "withdraw": "A higher score only on grid-aligned historical references cannot demonstrate better image usefulness."
+}

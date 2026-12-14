@@ -1,0 +1,12 @@
+{
+  "status": "Exploratory time-ordered stress test. Later episodes have already been used for model development. This is not a fresh outside test.",
+  "targets": [
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+  ],
+  "training": "Use all episodes preceding the prior episode. The prior episode selects the number of trees or neural epochs. No fitted OCR roles or topic probabilities, no E2 cuts, reference candidate lists only. Evaluate 420-protocol chapter ranking on the five specified targets, including X; train B-only. No early model selection across held-out episodes.",
+  "comparison": "5-seed binary LightGBM with position, audiovisual, OCR and 329-d features. 3-seed set attention with 329-d. Equal average of the normalized predictions for the two 329-d models. Report all six, primary 329-d tree vs audiovisual. No influence on the delivered selections."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "Additional exploratory diagnosis after the observation of five-second quantization of reference boundaries. Never change actual E2 intervals or score a reference-only candidate as output.",
+  "sets": [
+    "auto",
+    "dev_auto",
+    "perturb1",
+    "perturb2",
+    "perturb3",
+    "perturb4",
+    "perturb5"
+  ],
+  "prior": "Within each predicted chapter approximate exposure to the historical sampler by marginalizing over plausible nearby start/end pairs. Compare 5-second quantization and irregular offsets to distinguish tool artifacts. No reference time in automatic features. Use only candidates in the old five-view union.",
+  "grid": [
+    0,
+    0.25,
+    0.5,
+    1,
+    1.5
+  ],
+  "default": 0.5,
+  "formula": "Within-list z + strength times log(0.05 + exposure) over the same 13,943 options. Prior uses approximate Laplace start/end error scale of 6 seconds. Explicitly separate label-tool compatibility from quality.",
+  "variant": [
+    "neutral",
+    "grid",
+    "hybrid"
+  ],
+  "validation": "Determine one strength per outer fold by maximising B-only interval nDCG on the next held-out validation episode using original seeds. Apply to all test seed groups as a stress test.",
+  "learning": "Optional direct training comparisons on identical synthetic jitter folds with no extra labels. Compare raw+exposure, exposure only, inclusion times conditional choice, training-only exposure-censorship. Do not promote to the main front page on exact agreement alone.",
+  "primary": "Keep the original tree release for blinded use. Report improvements and losses separately."
+}

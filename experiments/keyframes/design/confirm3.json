@@ -1,0 +1,6 @@
+{
+  "D": [1399,3947,50129,120607,47839],
+  "E": [72367,51131,39623,39149,42937],
+  "basis": "After the first two new seed groups, the automatic tree-only version appears more stable. Compare two fresh seed groups against the compact+attention alternative. Record all five groups. Do not rank individual seeds to pick a winner.",
+  "report": "Shorthand original = initial A. Keep A installed. For routine use prefer automatic model family with better five-group mean nDCG when recall is comparable. Keep both score lists separately. Reproduce the reference ensemble across B, C, D and E."
+}

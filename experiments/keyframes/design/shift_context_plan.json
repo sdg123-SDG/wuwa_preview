@@ -1,0 +1,18 @@
+{
+  "rationale": "3.8 had 14 matched chapters with candidates but no exact pick at ranks 1–3. Test whether the shifted branch can benefit from screen category and topic estimates in addition to the original branch which already has them. This hypothesis was suggested by the temporal test. Do not use a per-episode fix.",
+  "control": "Keep every training jitter choice, five separate seed groups, objective, numbers of LightGBM trees, validation rule, first branch, automatic intervals, input times and redundancy handling fixed. 329 base features followed by 64 profile and topic fields selected as in gist. The change of feature count can alter stochastic subsampling. Include both replacement and pre-defined halfway (1/2 original, 1/4 old jitter, 1/4 new jitter).",
+  "stages": [
+    "loeo",
+    "chrono"
+  ],
+  "groups": [
+    "original",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "primary": "5-group ensemble replacement vs identical original estimator. Evaluate anchored nDCG@3 on fixed top three, exact and near hits, typed word matches and redundancy. Report all episodes and seed means including outcomes for 3.8. No selection of winning seed or test-based fallback. No rewriting the shipped results.",
+  "splits": "Nine 7+1+1 folds use cached completely cross-fitted training profiles. Rolling uses only the previous 3–7 releases with current training release excluded for categorisation and topic feature prediction. No trained features from validation or test. Check raw shifted feature order and original predictions before reporting.",
+  "criteria": "Record whether replacement improves both chronological and leave-one-out mean anchored nDCG@3, without losses on exact and close coverage, recognized word/type count or duplicates. If any fail retain the simpler existing branch."
+}

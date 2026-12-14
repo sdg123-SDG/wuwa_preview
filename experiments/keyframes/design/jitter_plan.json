@@ -1,0 +1,13 @@
+{
+"motivation": "Run a final robustness experiment on automatically segmented episodes. Shift training boundaries only. No use of outer labels when generating automatic proposals.",
+"seeds": [20261212,44021],
+"jitter": [4,8,12,6,10],
+"train": ["perturb1","perturb2","perturb3","perturb4","perturb5"],
+"views": ["auto","phase5","phase10","shift-3","shift3"],
+"models": ["binary","lambda"],
+"early_stop_rounds": [40,80,140,220,320],
+"base": "second/pair",
+"fixed_choice": "Combined half of jitter-trained binary and LambdaRank, half of original pair merged over all five proposals. MMR 0.5 and suppression of adjacent pHash duplicates within 3 seconds, no rejection.",
+"controls": ["no schedule attributes","single schedule","schedule attributes","original only","joint"],
+"evidence": "Automatic-policy sensitivity experiment, not an independent test set."
+}

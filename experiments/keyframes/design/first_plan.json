@@ -1,0 +1,7 @@
+{
+  "family": "first",
+  "protocol": "c76b72625ca2851aa473022203079a3278e59b76eef2cf2b0db0faeaf5d4baab",
+  "members": ["lambda_full","binary_full","bilstm_brief_mix","set_brief_mix"],
+  "scores": "Within candidate list center by mean, divide by population SD with floor 1e-5, then equal average",
+  "neural": {"seed": [20261212,44021,81769], "dim":64, "steps":[3,5,8,12,18,24,32], "loss":"0.65 normalized positive cross entropy + 0.35 RankNet average per chapter"}
+}

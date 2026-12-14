@@ -1,0 +1,12 @@
+{
+  "stage": "Exploratory follow-up to the rolling-origin study. Reuse previously selected iterations and epochs as-is. For each target, refit on all strictly earlier videos including the validation predecessor. No test label, future record, supervised role or topic prior is used for fitting.",
+  "methods": [
+    "vision",
+    "text",
+    "care",
+    "set",
+    "combined"
+  ],
+  "primary": "Aligned comparison of the OCR tree trained on 4–8 previous episodes against the identical model trained on 3–7 earlier ones; compare also against refit audiovisual tree. No choice of method using temporal test labels.",
+  "scope": "Same 5 fixed iterations per tree and 3 network seeds as the prior study. Within-reference ranking only. This test cannot substitute for future untouched data."
+}

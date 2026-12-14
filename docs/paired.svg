@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="494" viewBox="0 0 1110 494" role="img">
+<title>九期留一验证，每格为主方案减 FLAML 的分数差</title>
+<rect width="1110" height="494" rx="18" fill="#0d1929"/>
+<g font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="36" y="39" font-size="14" fill="#d9c398" text-anchor="start">WUWA     /     EPISODE STUDY                                      3.0   —   3.8</text>
+<text x="35" y="82" font-size="28" fill="#eff6ff" text-anchor="start">与 AutoML 相比，各期分数变化有多大？</text>
+<text x="1072" y="78" font-size="15" fill="#adbdcd" text-anchor="end">青色为提高，橙色为下降</text>
+<text x="245" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.0</text>
+<text x="329" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.1</text>
+<text x="413" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.2</text>
+<text x="497" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.3</text>
+<text x="581" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.4</text>
+<text x="665" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.5</text>
+<text x="749" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.6</text>
+<text x="833" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.7</text>
+<text x="917" y="127" font-size="17" fill="#cbdce8" text-anchor="middle">3.8</text>
+<text x="1025" y="127" font-size="15" fill="#d9c398" text-anchor="middle">九期均值</text>
+<text x="36" y="166" font-size="18" fill="#eff6ff" text-anchor="start">文字归类</text>
+<text x="36" y="187" font-size="13" fill="#9cafc5" text-anchor="start">Macro-F1</text>
+<rect x="206" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.141"><title>3.0 文字归类  0.6701 − 0.6620</title></rect>
+<text x="245" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.008</text>
+<rect x="290" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.162"><title>3.1 文字归类  0.7934 − 0.7767</title></rect>
+<text x="329" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.017</text>
+<rect x="374" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.268"><title>3.2 文字归类  0.5982 − 0.5398</title></rect>
+<text x="413" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.058</text>
+<rect x="458" y="145" rx="6" width="79" height="53" fill="#fc9763" fill-opacity="0.338"><title>3.3 文字归类  0.5497 − 0.6355</title></rect>
+<text x="497" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">-0.086</text>
+<rect x="542" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.339"><title>3.4 文字归类  0.5701 − 0.4839</title></rect>
+<text x="581" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.086</text>
+<rect x="626" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.163"><title>3.5 文字归类  0.5889 − 0.5721</title></rect>
+<text x="665" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.017</text>
+<rect x="710" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.417"><title>3.6 文字归类  0.4837 − 0.3667</title></rect>
+<text x="749" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.117</text>
+<rect x="794" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.660"><title>3.7 文字归类  0.7370 − 0.5246</title></rect>
+<text x="833" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.212</text>
+<rect x="878" y="145" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.241"><title>3.8 文字归类  0.9429 − 0.8952</title></rect>
+<text x="917" y="178" font-size="16" fill="#eff6ff" text-anchor="middle">+0.048</text>
+<text x="1025" y="178" font-size="18" fill="#eddbb4" text-anchor="middle">+0.0530</text>
+<text x="36" y="225" font-size="18" fill="#eff6ff" text-anchor="start">主题分类</text>
+<text x="36" y="246" font-size="13" fill="#9cafc5" text-anchor="start">Macro-F1</text>
+<rect x="206" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.356"><title>3.0 主题分类  0.8896 − 0.7969</title></rect>
+<text x="245" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.093</text>
+<rect x="290" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.730"><title>3.1 主题分类  0.9311 − 0.6682</title></rect>
+<text x="329" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.263</text>
+<rect x="374" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.388"><title>3.2 主题分类  0.8664 − 0.7609</title></rect>
+<text x="413" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.105</text>
+<rect x="458" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.730"><title>3.3 主题分类  0.9228 − 0.5034</title></rect>
+<text x="497" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.419</text>
+<rect x="542" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.519"><title>3.4 主题分类  0.8731 − 0.7162</title></rect>
+<text x="581" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.157</text>
+<rect x="626" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.203"><title>3.5 主题分类  0.8666 − 0.8339</title></rect>
+<text x="665" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.033</text>
+<rect x="710" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.400"><title>3.6 主题分类  0.9212 − 0.8109</title></rect>
+<text x="749" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.110</text>
+<rect x="794" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.370"><title>3.7 主题分类  0.9412 − 0.8430</title></rect>
+<text x="833" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.098</text>
+<rect x="878" y="204" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.246"><title>3.8 主题分类  0.9464 − 0.8968</title></rect>
+<text x="917" y="237" font-size="16" fill="#eff6ff" text-anchor="middle">+0.050</text>
+<text x="1025" y="237" font-size="18" fill="#eddbb4" text-anchor="middle">+0.1476</text>
+<text x="36" y="284" font-size="18" fill="#eff6ff" text-anchor="start">章节边界</text>
+<text x="36" y="305" font-size="13" fill="#9cafc5" text-anchor="start">F1 @ 10s</text>
+<rect x="206" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.154"><title>3.0 章节边界  0.7727 − 0.7595</title></rect>
+<text x="245" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.013</text>
+<rect x="290" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.197"><title>3.1 章节边界  0.8108 − 0.7805</title></rect>
+<text x="329" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.030</text>
+<rect x="374" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.366"><title>3.2 章节边界  0.8148 − 0.7179</title></rect>
+<text x="413" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.097</text>
+<rect x="458" y="263" rx="6" width="79" height="53" fill="#fc9763" fill-opacity="0.207"><title>3.3 章节边界  0.7328 − 0.7669</title></rect>
+<text x="497" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">-0.034</text>
+<rect x="542" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.195"><title>3.4 章节边界  0.7327 − 0.7033</title></rect>
+<text x="581" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.029</text>
+<rect x="626" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.194"><title>3.5 章节边界  0.7910 − 0.7619</title></rect>
+<text x="665" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.029</text>
+<rect x="710" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.330"><title>3.6 章节边界  0.8602 − 0.7778</title></rect>
+<text x="749" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.082</text>
+<rect x="794" y="263" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.131"><title>3.7 章节边界  0.7805 − 0.7761</title></rect>
+<text x="833" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">+0.004</text>
+<rect x="878" y="263" rx="6" width="79" height="53" fill="#fc9763" fill-opacity="0.131"><title>3.8 章节边界  0.7250 − 0.7294</title></rect>
+<text x="917" y="296" font-size="16" fill="#eff6ff" text-anchor="middle">-0.004</text>
+<text x="1025" y="296" font-size="18" fill="#eddbb4" text-anchor="middle">+0.0275</text>
+<text x="36" y="343" font-size="18" fill="#eff6ff" text-anchor="start">人工章选图</text>
+<text x="36" y="364" font-size="13" fill="#9cafc5" text-anchor="start">nDCG @ 3</text>
+<rect x="206" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.505"><title>3.0 人工章选图  0.6433 − 0.4920</title></rect>
+<text x="245" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.151</text>
+<rect x="290" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.199"><title>3.1 人工章选图  0.5992 − 0.5680</title></rect>
+<text x="329" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.031</text>
+<rect x="374" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.286"><title>3.2 人工章选图  0.6162 − 0.5511</title></rect>
+<text x="413" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.065</text>
+<rect x="458" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.175"><title>3.3 人工章选图  0.6559 − 0.6342</title></rect>
+<text x="497" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.022</text>
+<rect x="542" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.203"><title>3.4 人工章选图  0.5658 − 0.5330</title></rect>
+<text x="581" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.033</text>
+<rect x="626" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.392"><title>3.5 人工章选图  0.4911 − 0.3840</title></rect>
+<text x="665" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.107</text>
+<rect x="710" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.230"><title>3.6 人工章选图  0.5067 − 0.4633</title></rect>
+<text x="749" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.043</text>
+<rect x="794" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.448"><title>3.7 人工章选图  0.5082 − 0.3791</title></rect>
+<text x="833" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.129</text>
+<rect x="878" y="322" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.380"><title>3.8 人工章选图  0.5018 − 0.3995</title></rect>
+<text x="917" y="355" font-size="16" fill="#eff6ff" text-anchor="middle">+0.102</text>
+<text x="1025" y="355" font-size="18" fill="#eddbb4" text-anchor="middle">+0.0760</text>
+<text x="36" y="402" font-size="18" fill="#eff6ff" text-anchor="start">自动章速览</text>
+<text x="36" y="423" font-size="13" fill="#9cafc5" text-anchor="start">nDCG @ 3</text>
+<rect x="206" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.478"><title>3.0 自动章速览  0.3768 − 0.2359</title></rect>
+<text x="245" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.141</text>
+<rect x="290" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.352"><title>3.1 自动章速览  0.4579 − 0.3666</title></rect>
+<text x="329" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.091</text>
+<rect x="374" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.402"><title>3.2 自动章速览  0.3332 − 0.2222</title></rect>
+<text x="413" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.111</text>
+<rect x="458" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.260"><title>3.3 自动章速览  0.3955 − 0.3405</title></rect>
+<text x="497" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.055</text>
+<rect x="542" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.303"><title>3.4 自动章速览  0.3565 − 0.2846</title></rect>
+<text x="581" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.072</text>
+<rect x="626" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.370"><title>3.5 自动章速览  0.3086 − 0.2102</title></rect>
+<text x="665" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.098</text>
+<rect x="710" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.323"><title>3.6 自动章速览  0.4017 − 0.3220</title></rect>
+<text x="749" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.080</text>
+<rect x="794" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.363"><title>3.7 自动章速览  0.3004 − 0.2046</title></rect>
+<text x="833" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.096</text>
+<rect x="878" y="381" rx="6" width="79" height="53" fill="#47cbbc" fill-opacity="0.361"><title>3.8 自动章速览  0.2130 − 0.1182</title></rect>
+<text x="917" y="414" font-size="16" fill="#eff6ff" text-anchor="middle">+0.095</text>
+<text x="1025" y="414" font-size="18" fill="#eddbb4" text-anchor="middle">+0.0932</text>
+<text x="36" y="470" font-size="15" fill="#adbdcd" text-anchor="start">按期配对，分数按 0–1 计。人工章固定章界。自动章使用预测区间，两种方法均展示 1,014 张图。</text>
+</g></svg>

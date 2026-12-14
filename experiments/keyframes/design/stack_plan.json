@@ -1,0 +1,29 @@
+{
+  "purpose": "Conditional reranking of the first six candidates, and separately allocation of 1,014 pictures. Exploratory after the miss analysis. No future labels. Protect the original release.",
+  "outer": "one test, next validation, seven training episodes",
+  "inner": "For each training episode hold it out for scoring. Fit the proxy on only the other six training episodes. Use solely visual/audio/OpenOCR features that do not use any episode supervision. Cache only for an identical tuple of six. Train once more on all seven for both validation and test.",
+  "base": {
+    "features": "329 raw inputs on perturbed groups",
+    "seed": [
+      20261212,
+      44021
+    ],
+    "objectives": [
+      "binary",
+      "lambdarank"
+    ],
+    "rounds": 140
+  },
+  "meta": {
+    "train": "Five shifted training layouts of each held-in training episode, labels from clean B only. If the positive is missing from first six, the displayed slate has no recovered picks. Training predicts human-record matches, other candidates are unknown in terms of quality.",
+    "models": [
+      "logistic",
+      "extra_trees",
+      "lightgbm"
+    ],
+    "input": "score margin, absolute and standardized probability, rank; visual distance and near duplicates; shot recurrence; exposure and local saliency. No manual boundaries in test. No E1/E2 learned scores in proxy or meta fits.",
+    "main": "Score the six leading proxies, use 0.35 per-query normalized conditional meta logit and 0.65 original consensus. Keep first, apply identical diversity. Separate test allowing first to change. No changing total frame count or chapters.",
+    "variants": "Compare calibrated additional-image allocation alone, then combined with the declared keep/novelty policy, using fixed original three candidates per chapter. No learning from A except already released advisory probability. Report mean deltas with no model averaging across human labels."
+  },
+  "objective": "First look at retrieval and anchored nDCG for ranking. For budgets require higher exact hits at fixed 1,014, no loss of typed information and duplicate-rate increase ≤0.01. If criteria fail, keep previous model."
+}

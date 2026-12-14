@@ -1,0 +1,14 @@
+{
+"primary": "fixed",
+"reason": "Exploratory after first pass. Preserve first locked four-way result. Compare new families without per-episode hand weights.",
+"pool": ["fixed","bag/binary_gist","bag/lambda_baseplus","extra/set_gist_mix","pgl/pgl_gist_top","bag/xt_gist","kernel/multi"],
+"groups": {
+ "pair": ["fixed","bag/binary_gist"],
+ "trees": ["bag/binary_gist","bag/lambda_baseplus","bag/xt_gist"],
+ "plus": ["bag/binary_gist","bag/lambda_baseplus","extra/set_gist_mix","pgl/pgl_gist_top"],
+ "comparison": ["fixed","bag/binary_gist","kernel/multi"],
+ "visual": ["fixed","conv/conv_hybrid","bag/binary_gist"],
+ "all": ["fixed","bag/binary_gist","bag/lambda_baseplus","extra/set_gist_mix","pgl/pgl_gist_top","bag/xt_gist","kernel/multi"]
+},
+"calibration": {"weights":"temperature softmax from validation nDCG, shrink halfway toward uniform", "temperature":0.03}
+}

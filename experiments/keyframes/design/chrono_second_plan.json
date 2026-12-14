@@ -1,0 +1,17 @@
+{
+  "followup": "Forecast transfer of the optional allocation step, after the historical 5-window ASRF shift vs unshifted comparison. Training windows, steps, base recipes, human supervision, weighting, all five seed groups and output budgets unchanged. Predict utility for incremental slots only. Neither ordering nor candidates may change.",
+  "inner": "During fitting, score each of 3–7 earlier training videos on the other 2–6. Use 5 prebuilt jitter variants of that training video. Fit four scoring models on all 3–7 earlier training videos for test. Per-window development and test withheld from all fits. Do not tune on test.",
+  "arms": [
+    "quality",
+    "quality_text"
+  ],
+  "groups": [
+    "original",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "frozen": "The only chapter with <3 available images (3.6, start=3060, 2 candidates) keeps the baseline allocation, with no exposure to an impossible extra option. All other chapters follow the unmodified integer program.",
+  "evaluation": "All 5x5 price/rank seeds plus fixed five-group blend x 5 repeats. Main temporal contrast five-group blend with original metamodel versus standard priority_text, nDCG@3 and same-second counts with category coverage and duplicate checks as separate criteria. Replication does not affect the saved nine retrospective rounds. If the second pass is unstable favor the simpler policy for a future release."
+}

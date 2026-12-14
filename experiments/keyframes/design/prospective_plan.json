@@ -1,0 +1,21 @@
+{
+  "purpose": "Retrospective rolling-origin test on five already-studied releases (3.4 through 3.8). Human reference chapters used only for training, development and scoring, never as input to automatic predictions on the target. Separate from the nine-episode retrospective main results.",
+  "targets": [
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+  ],
+  "stage1": "Read existing label-free screen OpenOCR, retrain lightweight block LinearSVC on all releases earlier than previous. Inside train, exclude the source release when generating supervised features. Never use future episodes when learning transforms. Use counts and links.",
+  "stage2": "Use only earlier than predecessor in learning. Train character SVD on those releases, compact ASRF with no pretrained vectors or kernel priors; mean 3 seeds. Predict all/same/switch boundaries by 3 soft target trees with just the clean upstream inputs. Pick checkpoints, peak policy and duration/transition decoder on predecessor. Apply frozen pipeline offline to target.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 320,
+  "stage3": "Load previous expanding-window fit and all-past refits. Compare same full chronological stage 2 intervals and 5 schedules for audio-visual tree, OCR tree, 329D tree, 329D set network, equal standardized tree/set blend. Study one vs five schedules; fixed 3 pictures, never use manual query at inference. Keep MMR settings. For a comparable cost control evaluate 2 pictures per predicted chapter. Separately test new automatic redistribution based on predicted scores and nonduplicated machine words only if declared before indicated evaluation.",
+  "primary": "All-past refit 329D tree + set attention on five candidate schedules and top 3 versus OCR tree on same input and also single schedule; nDCG@3 including unmatched, macro over 5 test episodes, report exact and near counts and topic-aware score. Report other methods since relative order is unknown. No candidate selected using these results to change primary deliverables.",
+  "control": "The five targets have been seen during method development. No estimate of untouched generalization. Upstream reduced to run on CPU without the full twelve networks. Do not attribute gap to chronology alone."
+}

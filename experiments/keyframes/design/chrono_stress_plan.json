@@ -1,0 +1,13 @@
+{
+  "reason": "Post-hoc transfer of the nine-fold small and multi-seed tree pipelines after seeing five target results with plain ranking. No change to published outputs. No new labels.",
+  "sets": [
+    "original",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "spec": "Same earlier than predecessor training for the 17-type classifiers, plain multiview kernel topic predictions, 393D branch and jitter branch, and prefix advice. Train the clean 393D branch on human boundaries. Validate the jitter branch on the predecessor automatic intervals predicted by this same ASRF pipeline (these are also used for ASRF checkpoint selection). Evaluate on the same frozen five test intervals from chron_net3. Baseline merge, shift-aware ranker and their half blend. Five ensemble memberships unchanged. Use weighted coverage allocation only for the blend. Same MMR+time rule. Do not reuse any baseline 9-fold test predictions or fitted models.",
+  "main": "Five-group, half binary plus half binary/LambdaRank jitter branch versus binary branch alone on same automatic 5-schedule pool and at most 3 images per chapter. Also compare with the pre-existing OCR only and tree/set baselines. Macro nDCG@3 with unmatched zero, exact hits, near hits, fraction topic correct. At fixed 2 per chapter compare with priority_text using only earlier fitted advice. No pooled utility score or new threshold sweep.",
+  "secondary": "Crossfit the same basic residual-budget strategy with only earlier videos if feasible. Keep controls and after-the-fact methods separate."
+}

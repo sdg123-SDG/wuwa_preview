@@ -1,0 +1,14 @@
+{
+  "status": "Exploratory recommendation, after five seed group comparison. No new truth. Preserve original group and avoid selecting one favourable seed.",
+  "hypothesis": "Equal averaging entire fitted groups could make predictions less dependent on the individual early stopping point. Keep all candidate sets, advisory gates, priors and card budgets unchanged.",
+  "groups": [
+    "original",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "combine": "Unweighted arithmetic mean of the stored tree predictions before reranking. Also report full and arithmetic 50/50 of both families. Test variability by leaving out each entire seed group.",
+  "default": "trees",
+  "recommend": "Keep the original release unchanged. Recommend a separate five-group result only if it exceeds BOTH mean automatic n3 and mean exact recovery of the five groups, no more than 0.01 worse mean duplicate rate, and does not lose more than 1% of typed word coverage. Use independent serialized model replay before publishing it as a deployable option. Never choose one initialization by its test result."
+}

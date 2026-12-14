@@ -1,0 +1,13 @@
+{
+  "stage": "Preregistered seed stress test after observing A / individual and five-group results. Same nine episodes are development data.",
+  "groups": [
+    "original",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "source": "Keep exactly the same outer/inner folds and feature columns. Use the declared seed pair for the six-episode and seven-episode trees. First seed for randomized probability models. Compare only original, quality and quality_text on the equal five-group predictions, plus all 5x5 main-ensemble by calibration-group combinations. Do not choose a seed.",
+  "roles": "Original release and the original priority_text five-group release remain immutable. Export an exploratory, separate display version only with exact same chapter budgets and top-three order, when mean hits, recorded word+category matches, nDCG and duplicate pair counts do not regress vs the old adaptive allocator; otherwise analysis only. The original A metamodel would be serialized for that option.",
+  "rationale": "The primary quality arm (360 exact, 278 keys) failed its promotion criterion. quality_text, a separate secondary, had 363 exact and 281 keys and is investigated as exploratory, not an independent confirmation."
+}

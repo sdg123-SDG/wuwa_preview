@@ -1,0 +1,9 @@
+{
+"targets":["fixed","second/pair","second/plus","second/trees"],
+"schedules":["original","offset_nms","combined_backed","extended","extended_backed"],
+"post":["base","gentle","medium"],
+"fixed_model":"second/pair",
+"eligibility":0.005,
+"priority":["validation anchored nDCG@3 within 0.005 of best","largest mean pHash-distinct count","fewer extraction schedules","higher nDCG","stable declaration order"],
+"scope":"Exploratory validation-selected deployment on saved E2 validation intervals. Each test episode only uses its own held-out next episode for policy choice."
+}

@@ -1,0 +1,9 @@
+{
+ "original":[20261212,44021,81769,30871,76097],
+ "B":[57631,19211,33867,22979,91103],
+ "C":[7333,16987,50221,78319,337],
+ "assignment":"First 5 seeds for binary gist, first 2 for each jitter tree method, first 3 for local/global attention. Identical sets of nine test episodes. No selecting the best seed.",
+ "mixture":[0.5,0.25,0.25],
+ "post":{"mmr":0.5,"seconds":3},
+ "default":"First set of weights. Later runs are sensitivity analyses. Compression trial uses only the first seed in each training family. Report if mean nDCG loss is no more than 0.003 and mean micro recall loss no more than 0.01."
+}

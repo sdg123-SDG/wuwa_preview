@@ -1,0 +1,5 @@
+-r requirements.txt
+flaml==2.8.0
+xgboost-cpu==2.1.4
+pandas==2.3.3
+psutil==7.2.2

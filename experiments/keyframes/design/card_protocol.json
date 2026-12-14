@@ -1,0 +1,8 @@
+{
+ "status":"Exploratory secondary proxy. This was proposed after ranker training, before testing OCR coverage.",
+ "gold":"Experiment 1 historical reviewed accept and edit records only, no assist/bulk. Drop no-information and version-name, normalize using E1, prefer manual correction when present. Deduplicate on (episode, manual chapter id, class, normalized word).",
+ "eligible":"Credit a hit if a selected second is in this reference chapter, matches the normalized string, and the non-subtitle E1 counts prediction of the same block also has the right class. Also report string alone, counts in all seconds and in the candidate pool. A query can match multiple distinct blocks. One key can earn at most one credit.",
+ "inference":"Neither reference categories nor words are used to select test images. E1 role probabilities and OpenOCR words only. Preserve first image. Use the standard MMR and within-three-second suppression with additional marginal bonus for visible non-version information that has not been selected yet.",
+ "strength":[0.0,0.15,0.3,0.6,1.0,1.5],
+ "policy":"On the next validation episode only, require anchored nDCG within 0.005 of no bonus. Maximize exact category+text hits, break ties by higher nDCG and then smallest bonus. Test once per fold with that policy. No composite metric."
+}

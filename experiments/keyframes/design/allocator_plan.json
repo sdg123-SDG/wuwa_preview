@@ -1,0 +1,22 @@
+{
+  "status": "Separate exploratory correction. After inspecting that posterior-only allocation gave 366 exact choices but increased duplicates, optimize under hard display constraints. No additional training labels or reference counts.",
+  "source": "Predicted natural ASRF/TCN chapter layout; originally published top-three. Predicted slot likelihood learned on six-of-seven pseudo tests, frozen second-pass model. No reranking or deleting the first item.",
+  "budget": "Each episode gets the identical total number of picks, with exactly the same counts of one-, two- and three-image chapters as released priority_text. Keep ranked prefixes.",
+  "program": "Binary variable per chapter and allowed prefix length. Sum to 1 in a chapter. Maximize predicted recovered-seconds likelihood summed across incremental images subject to safety constraints based only on predictive metadata.",
+  "constraints": [
+    "Total near pairs pHash <7 cannot increase in an episode.",
+    "Total redundant pairs pHash <12 and sum of within-chapter redundancy fractions cannot increase.",
+    "The number of extra slots given to advisory warnings cannot increase.",
+    "Predicted text coverage (normalized word plus class proxy) cannot decrease using total unique pairs per chapter, log confidence mass, and number of chapters with at least one additional word."
+  ],
+  "compare": [
+    "count",
+    "duplicate",
+    "quality",
+    "quality_gate",
+    "quality_text",
+    "relaxed"
+  ],
+  "primary": "quality",
+  "standard": "Only promote if strictly higher exact recovery, nonlower nDCG, nonlower audited text+category hits, nonhigher near-duplicate ratio and no loss of average hits across five base-model seed groups. Keep even a promoted method separate from the original and same-budget control."
+}
